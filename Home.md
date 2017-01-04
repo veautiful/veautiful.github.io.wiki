@@ -1,32 +1,32 @@
-Welcome to the veautiful.github.io wiki!
+CDCollection
 
     `import java.text.NumberFormat;
-import java.util.*;
-public class CDCollection{
-    List<CDItem> list=new ArrayList<CDItem>();
-    private CD[] container;
-    private int count; 
-    private double total;
+     import java.util.*;
+     public class CDCollection{
+       List<CDItem> list=new ArrayList<CDItem>();
+       private CD[] container;
+       private int count; 
+       private double total;
     
-    public CDCollection() {
+     public CDCollection() {
         container = new CD[50];
         total = 0.0;
         count = 0;
-    }
+     }
     
-    public void newCD (String title, String artist, double albumTotal, int numSongs)
-    {
-        if (count == container.length)
-        increaseAmt();
+     public void newCD (String title, String artist, double albumTotal, int numSongs)
+     {
+         if (count == container.length)
+         increaseAmt();
         
-        container[count] = new CD (title, artist, albumTotal, numSongs);
-        total += albumTotal;
-        total++;
-    }
+         container[count] = new CD (title, artist, albumTotal, numSongs);
+         total += albumTotal;
+         total++;
+      }
        
-    public String toString(){
-     
-   {
+      public String toString(){
+      
+      {
       NumberFormat fmt = NumberFormat.getCurrencyInstance();
 
       String report = "&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&\n";
@@ -43,20 +43,20 @@ public class CDCollection{
          report += container[cd].toString() + "\n";
 
       return report;
-   }
-    }
+     }
+     }
     
-    private void increaseAmt() 
-    {
+      private void increaseAmt() 
+     {
         CD[] hold = new CD[container.length * 2];
         for (int album = 0; album < container.length; album++)
         hold[album] = container[album];
         
         container = hold;
-    }
+      }
     
-    public void sort(){
+         public void sort(){
         Collections.sort(list);
-}
-}
+      }
+      }
   `
